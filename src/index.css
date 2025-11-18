@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    list-style: none;
+}
+
+body{
+    background-color: #29353c;
+    color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card-container{
+    background-color: #44576d;
+    padding: 24px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    width: 500px;
+}
+
+.card-container .header{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card-container .header h1{
+    font-size: 24px;
+}
+
+.card-container .header p{
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #dfebf6;
+    margin: 4px;
+}
+
+.card-container .questions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-container .questions li {
+    background-color: #5f7888;
+    padding: 15px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button{
+    background-color: #29353c;
+    color: #ccc;
+    border: transparent;
+    padding: 14px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.correct {
+    border: 1px solid #17c48a;
+    color: #17c48a;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.incorrect {
+    border: 1px solid tomato;
+    color: tomato;
+}
+
+.score-section{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.perfect-score{
+    animation: perfect-pop 0.8s ease-in-out infinite alternate;
+}
+
+.congrats-text{
+    color: #17c48a;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+@keyframes perfect-pop{
+    from{
+        transform: scale(1);
+        text-shadow: 0 0 5px rgba(23,196,138,0.5);
+    }
+    to{
+        transform: scale(1.05);
+        text-shadow: 0 0 15px rgba(23,196,138,0.8);
+    }
+}
